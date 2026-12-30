@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# 変換元・変換結果は公開しない
+*.mht
+*.mhtml
+*.pdf
